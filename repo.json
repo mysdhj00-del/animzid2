@@ -1,0 +1,21 @@
+{
+  "name": "AnimeZid",
+  "id": "animezid",
+  "description": "Anime streaming from animezid.cam",
+  "extensions": [
+    {
+      "name": "AnimeZid Main",
+      "id": "animezid-main",
+      "url": "https://animezid.cam/manifest.json",
+      "description": "Main AnimeZid extension for streaming anime"
+    },
+    {
+      "name": "AnimeZid Dub",
+      "id": "animezid-dub",
+      "url": "https://animezid.cam/dub-manifest.json",
+      "description": "AnimeZid dubbed content extension"
+    }
+  ]
+}
+
+
